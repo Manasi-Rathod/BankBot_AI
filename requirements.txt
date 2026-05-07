@@ -1,0 +1,7 @@
+streamlit
+python-docx
+sentence-transformers
+numpy
+scikit-learn
+groq
+python-dotenv
