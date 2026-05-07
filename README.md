@@ -84,8 +84,7 @@ Bank_Chatbot/
 
 # System Architecture
 
-<img width="1122" height="1402" alt="ChatGPT Image May 7, 2026, 06_48_07 PM" src="https://github.com/user-attachments/assets/0126a8bc-94aa-41aa-8e37-69ae7b698675" />
-
+<img width="1122" height="1264" alt="ChatGPT Image May 7, 2026, 06_48_07 PM" src="https://github.com/user-attachments/assets/f54d96be-7b82-4d03-ac8c-f04a73a8b879" />
 
 ---
 
